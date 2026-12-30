@@ -1,34 +1,53 @@
 # Success exponents for entanglement-assisted interactive computation
 
-Aizan Sousuke · Research preprint · 28 December 2026
+How fast does the probability of getting **every answer right** fall when two parties have too little communication? This repository collects a [main preprint](Paper.pdf), two companion papers, proofs and reproducible checks for this question.
 
-[Read the paper (PDF)](Paper.pdf) · [Typst source](Source/paper.typ)
+Alice and Bob receive strings of inputs to a fixed finite total function. They may share entanglement and exchange messages in either direction. Alice alone returns the answer string. Every execution must fit the communication budget, and the number of rounds may grow with the block length.
 
-How fast does the probability of getting every coordinate right decay when two parties have a limited communication budget? We consider finite total functions, prior entanglement, a worst-case qubit budget and no uniform bound on the number of rounds. Alice alone outputs the entire answer.
+## Main Results
 
-The paper characterizes the worst-input success exponent using a fixed joint prior at each rate and a regularized optimization over positive semidefinite matrices. It also gives finite-block bounds using a Schatten fourth moment and joint types. For a connected example with 64 columns, the bound certifies exponential decay below approximately 2.1763 qubits per coordinate.
+- **One hard input law at each rate.** Write $P_n(R)$ for the best worst-input probability of answering all $n$ coordinates correctly using at most $\lfloor nR\rfloor$ qubits. Theorem A gives a joint law, fixed across block lengths, under which every protocol succeeds with probability at most $2^{-nE(R)}$ on independent draws. Here $E(R)$ is the limiting worst-input success exponent.
+- **A matrix formula.** Theorem B expresses the exponent through a regularized optimization over positive semidefinite matrices. The construction encodes a whole transcript type while keeping the communication budget valid on paths that abort.
+- **The threshold question.** Theorem C compares the onset of exponential decay with the vanishing-error rate through two orders of limits. It proves continuity at each fixed block length. Whether the thresholds coincide for every finite total function remains open.
+- **Computable lower bounds.** Theorems D and E use a fourth moment and joint input types. For endpoint selection on a biregular bipartite graph of minimum degree $t\ge 2$, the two thresholds differ by at most $\tfrac12\log_2(1+1/(t(t-1)))$ qubits per coordinate.
+- **A connected graph with 64 edges.** Section 7 gives a lower bound of approximately 2.1763 qubits per coordinate. A [separate research note](research/quantum-interactive/graph-prior.md) changes the input law and certifies a lower bound strictly above **2.1927**. The exact threshold for this example is unknown.
 
-**Open question.** Does the threshold for a positive exponent equal the vanishing-error rate for every finite total function? The paper identifies a limiting step needed to close the gap. The numerical threshold above is a lower bound.
+## Papers
 
-## Companion drafts cited in the paper
+| Manuscript | PDF | Typst source |
+| --- | --- | --- |
+| Success exponents for entanglement-assisted interactive computation | [24 pages](Paper.pdf) | [paper.typ](Source/paper.typ) |
+| Zero-error quantum information and reliable interactive computation | [25 pages](Companions/rate.pdf) | [rate.typ](Companions/rate.typ) |
+| Strong converses for quantum replies after classical interaction | [16 pages](Companions/converse.pdf) | [converse.typ](Companions/converse.typ) |
 
-- [Zero-error quantum information and reliable interactive computation](Companions/rate.pdf)
-- [Strong converses for quantum replies after classical interaction](Companions/converse.pdf)
+[Download the current repository](https://github.com/Aizan-Sousuke/quantum-success-exponents/archive/refs/heads/main.zip) · [Tagged releases](https://github.com/Aizan-Sousuke/quantum-success-exponents/releases) · [Original Zenodo archive](https://doi.org/10.5281/zenodo.25721309) · [Build instructions](Source/README.md)
 
-## Reproduction
+## Research Reports
 
-Run the following commands from the repository root with Node.js and npm.
+- [Which threshold does each paper address?](reports/thresholds.md)
+- [Optimizing the joint law in Theorem E](research/quantum-interactive/graph-prior.md)
+- [Verification coverage and limitations](reports/verification.md)
+
+## Verification
+
+Run all six suites from the repository root with Node.js. No package installation is needed for the checks.
 
 ~~~sh
-node Checks/endpoint.mjs
-node Checks/matrix-exponent-check.mjs
-node Checks/variational-messages.mjs
-npm install --prefix Source @myriaddreamin/typst-ts-node-compiler@0.7.0
-node Source/build.cjs
+node research/quantum-interactive/verify-all.mjs
 ~~~
 
-The scripts check selected examples, arithmetic and matrix inequalities. They do not verify all proofs.
+The runner stops on the first failure. A successful run writes the [verification summary](research/quantum-interactive/verification-summary.json) with a SHA-256 digest for each script. These finite checks do not establish the general theorems.
 
-## Disclosure
+## Repository Layout
 
-This work was prepared with AI assistance. This preprint has not undergone peer review.
+- [Source](Source/) contains the main manuscript and the build script for all three papers.
+- [Companions](Companions/) contains the two companion PDFs and their sources.
+- [reports](reports/) explains the results and the checks.
+- [research/quantum-interactive](research/quantum-interactive/) contains the supplementary derivation, test runner and results.
+- [Checks](Checks/) contains the individual Node.js scripts.
+
+## Contact
+
+Aizan Sousuke · [bhhh08576@gmail.com](mailto:bhhh08576@gmail.com)
+
+This work was prepared with AI assistance. The manuscripts have not undergone peer review.

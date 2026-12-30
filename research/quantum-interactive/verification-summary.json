@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "file": "Checks/endpoint.mjs",
+      "sha256": "5d0631f71e1b980a82f91e71c7f36923efeb9b674b4e9f05d8df7a20c2825f6f",
+      "status": "passed"
+    },
+    {
+      "file": "Checks/matrix-exponent-check.mjs",
+      "sha256": "e2a2993588783849318660eaaeb3c9891f63b8206367c72560efd8f7241d8960",
+      "status": "passed"
+    },
+    {
+      "file": "Checks/variational-messages.mjs",
+      "sha256": "3afb23aa75484d31667288621b13a3e9b6b81553501dda80618446367b06dca8",
+      "status": "passed"
+    },
+    {
+      "file": "Checks/rate.mjs",
+      "sha256": "cc8b9ac88afc6ff4279d12be54b4864561951154b6431593ddac61a618bb1507",
+      "status": "passed"
+    },
+    {
+      "file": "Checks/converse.mjs",
+      "sha256": "27d27b4e5dbcb69a15a9bf297b2413e1122621f15d574ef47d48340be34b2f9c",
+      "status": "passed"
+    },
+    {
+      "file": "Checks/graph-prior.mjs",
+      "sha256": "d7d564c1cdba4a1947f5c755bd06488967d06e149382bde4bf329139859b38fc",
+      "status": "passed"
+    }
+  ]
+}

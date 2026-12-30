@@ -1,0 +1,2 @@
+*.mjs text eol=lf
+verification-summary.json text eol=lf
