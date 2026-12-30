@@ -565,7 +565,7 @@ For a fixed error $0<epsilon<1$, let $q_n(epsilon)$ denote the infimum of worst-
 $ T_"exp" <= liminf_n frac(q_n(epsilon),n) <= limsup_n frac(q_n(epsilon),n) <= R_"van". $
 Equality of the outer terms would determine the amortized rate for every fixed error. Theorem E narrows this interval for biregular graphs. For general functions, Theorem C isolates a sufficient analytic step. One must control the effect of the tilt after taking the infimum over block lengths. The pruning argument handles $n beta -> 0$, whereas a gap would require near minimizers with $n beta -> infinity$. Controlling this latter regime remains open.
 
-*Disclosure.* Generative AI was used extensively in developing the arguments, drafting the manuscript, and writing verification scripts. The results are research claims and have not undergone peer review. The general exponential strong converse remains open.
+*Disclosure.* This work was prepared with AI assistance. This preprint has not undergone peer review. The general exponential strong converse remains open.
 
 == References
 

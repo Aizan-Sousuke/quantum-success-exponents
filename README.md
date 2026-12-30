@@ -1,4 +1,4 @@
-﻿# Success exponents for entanglement-assisted interactive computation
+# Success exponents for entanglement-assisted interactive computation
 
 Aizan Sousuke · Research preprint · 28 December 2026
 
@@ -31,4 +31,4 @@ The scripts check selected examples, arithmetic and matrix inequalities. They do
 
 ## Disclosure
 
-Generative AI was used extensively in developing the arguments, drafting the manuscript and writing verification scripts. This preprint has not undergone peer review.
+This work was prepared with AI assistance. This preprint has not undergone peer review.

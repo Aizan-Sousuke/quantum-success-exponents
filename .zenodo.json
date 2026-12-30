@@ -1,5 +1,5 @@
 {
-    "description":  "\u003cp\u003eReproducibility archive for the research preprint by Aizan Sousuke. Includes the paper, Typst source, two companion drafts and three Node.js checks. The paper studies worst-input success exponents with prior entanglement and unrestricted interaction. The general exponential strong converse remains open. Generative AI assisted with arguments, drafting and code. This work has not been peer reviewed.\u003c/p\u003e",
+    "description":  "\u003cp\u003eReproducibility archive for the research preprint by Aizan Sousuke. Includes the paper, Typst source, two companion drafts and three Node.js checks. The paper studies worst-input success exponents with prior entanglement and unrestricted interaction. The general exponential strong converse remains open. This work was prepared with AI assistance. This work has not been peer reviewed.\u003c/p\u003e",
     "upload_type":  "software",
     "creators":  [
                      {
